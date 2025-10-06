@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Pujitha Phani Sirigina
+# 👋 Hi, I’m Pujita Phani Sirigina
 🎓 3rd-year CSE(AI & ML Specialization) student passionate about coding and problem-solving.  
 🏫 Sasi Institute of Technology and Engineering, Tadepalligudem, AP  
 💻 Currently learning **Python** through hands-on projects and mini applications.  
